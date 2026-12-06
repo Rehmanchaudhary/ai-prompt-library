@@ -1,0 +1,522 @@
+[
+ {
+  "category": "Coding & Debugging",
+  "title": "Explain this code like I'm a beginner",
+  "prompt": "Paste your code, then ask: 'Explain this code line by line in simple words, tell me what each part does, and point out any part a beginner usually misunderstands.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Fix my bug, don't just give the answer",
+  "prompt": "Paste the error and the code, then ask: 'Find the bug, explain WHY it happens in 2-3 lines, then show the fixed code with a comment on the line you changed.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Review my code for mistakes",
+  "prompt": "Paste your code and ask: 'Review this code as a senior developer. List bugs, security issues, and performance problems, ranked from most serious to least serious.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Write clean code from a description",
+  "prompt": "Describe what you want in plain words, then ask: 'Write clean, well-named code for this, with comments only where the logic is not obvious, and no extra features I didn't ask for.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Convert code to another language",
+  "prompt": "Paste the code and ask: 'Rewrite this in [language], keeping the same behaviour. Explain any part that works differently in the new language.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Write unit tests for my function",
+  "prompt": "Paste the function and ask: 'Write unit tests for this function, including edge cases, empty input, and invalid input. Use [framework].'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Optimise this slow code",
+  "prompt": "Paste the code and ask: 'This code is slow. Tell me the bottleneck first, then show a faster version and explain why it is faster.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Explain an error message",
+  "prompt": "Paste the full error and ask: 'Explain this error in simple words, tell me the most likely cause, and give me the exact fix step by step.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Design a database schema",
+  "prompt": "Describe your app and ask: 'Design a database schema for this app. List the tables, columns, primary keys and relationships, and explain your choices.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Write a regex for me",
+  "prompt": "Describe the pattern and ask: 'Write a regular expression that matches [pattern]. Explain each part, and give 3 examples that match and 3 that don't.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Refactor without breaking it",
+  "prompt": "Paste the code and ask: 'Refactor this to be shorter and easier to read, without changing what it does. List what you changed and why.'"
+ },
+ {
+  "category": "Coding & Debugging",
+  "title": "Learn a new concept with examples",
+  "prompt": "Ask: 'Teach me [concept] in simple words, then give me 3 small examples from easiest to hardest, and one common mistake to avoid.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Make a study plan for my exam",
+  "prompt": "Tell the AI your subject, exam date and how many hours a day you have, then ask: 'Make me a day-by-day study plan, with what to study each day, revision days, and one rest day per week.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Summarise a long chapter",
+  "prompt": "Paste the chapter or your notes and ask: 'Summarise this in simple bullet points, then list the 5 most important ideas I must remember for the exam.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Explain a hard topic simply",
+  "prompt": "Ask: 'Explain [topic] as if I am 15 years old. Use one real-life example, then give me a one-line definition I can write in the exam.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Quiz me on this topic",
+  "prompt": "Paste your notes and ask: 'Make me a 10-question quiz from these notes: 5 multiple-choice, 3 short answers, 2 tricky ones. Don't show the answers until I answer.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Turn notes into flashcards",
+  "prompt": "Paste your notes and ask: 'Turn these notes into flashcards in a question on one side, answer on the other format, covering every key fact.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Check my assignment before I submit",
+  "prompt": "Paste your assignment and ask: 'Check this for me: is the answer correct, is anything missing, and is the explanation clear enough for a teacher to follow?'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Help me start an assignment I don't understand",
+  "prompt": "Paste the question and ask: 'I don't understand what this question is asking. Explain it in simple words, then tell me the first 3 steps to start, without doing the whole thing for me.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Make a revision sheet",
+  "prompt": "Paste your notes and ask: 'Make me a one-page revision sheet: key formulas/definitions, one example for each, and the mistakes students usually make.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Compare two concepts",
+  "prompt": "Ask: 'Compare [A] and [B] in a table: what they are, how they are different, when to use each, and one example of each.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Teach me with a story",
+  "prompt": "Ask: 'Teach me [topic] using a short story or analogy from everyday life, then ask me 3 questions to check I understood.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Plan a group project",
+  "prompt": "Describe the project and ask: 'Break this project into tasks for a team of 4, with who does what, deadlines, and what to do if someone falls behind.'"
+ },
+ {
+  "category": "Study, Assignments & Learning",
+  "title": "Improve my presentation",
+  "prompt": "Paste your slides outline and ask: 'Improve this presentation: better order, what to cut, what to add, and one strong opening line.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Write a CV summary for a student",
+  "prompt": "Give your skills and projects, then ask: 'Write a 3-line professional summary for my CV. I am a student with no job experience yet, so focus on skills and projects.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Tailor my CV to a job post",
+  "prompt": "Paste the job post and your CV, then ask: 'Rewrite my CV bullets so they match this job post. Use the job's own keywords, and don't invent experience I don't have.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Write a cover letter",
+  "prompt": "Give the job and company, then ask: 'Write a short, honest cover letter for this job. Keep it under 200 words and make the first line interesting.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Prepare for an interview question",
+  "prompt": "Ask: 'I have an interview for [role]. Give me the 10 most likely questions, and a strong sample answer for each, based on a student with projects but no job experience.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Explain my project in an interview",
+  "prompt": "Describe your project, then ask: 'Help me explain this project in 60 seconds in an interview: the problem, what I built, and what I learned.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Write a LinkedIn headline",
+  "prompt": "Give your skills, then ask: 'Write 5 LinkedIn headline options for me. I am a [degree] student skilled in [skills], looking for internships.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Follow up after an interview",
+  "prompt": "Ask: 'Write a short thank-you email after my interview. Thank them, mention one thing I liked about the role, and keep it under 100 words.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Find my skill gaps",
+  "prompt": "Paste a job post, then ask: 'Compare my skills [list them] with this job post. Tell me what I already have, what I'm missing, and what to learn first.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Write a cold email for an internship",
+  "prompt": "Give the company, then ask: 'Write a short cold email asking for an internship. Introduce me in 2 lines, mention one of my projects, and ask for a 15-minute call.'"
+ },
+ {
+  "category": "CV, Jobs & Interviews",
+  "title": "Answer 'tell me about yourself'",
+  "prompt": "Ask: 'Help me answer tell me about yourself in an interview. I am a student, my best projects are [list], and I want to sound confident but honest.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Write a business idea in one page",
+  "prompt": "Describe your idea, then ask: 'Turn this into a one-page business plan: problem, solution, who will pay, how much, and the first 3 steps.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Price my freelance work",
+  "prompt": "Describe the work, then ask: 'Help me price this freelance job. What should I charge as a beginner, what do experienced people charge, and what should I include in the price?'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Write a proposal for a client",
+  "prompt": "Give the client's request, then ask: 'Write a short freelance proposal: what I will deliver, how long it will take, the price, and why they should pick me.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Name my product",
+  "prompt": "Describe the product, then ask: 'Suggest 10 short, memorable names for this product, and tell me which one is best and why.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Write a social media post for my business",
+  "prompt": "Describe the product, then ask: 'Write a short social media post selling this product. One hook line, 3 benefits, and a call to action.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Handle a difficult client",
+  "prompt": "Describe the situation, then ask: 'A client is unhappy because [reason]. Write a polite reply that fixes the problem without arguing.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Plan a launch in 7 days",
+  "prompt": "Describe the product, then ask: 'Make a 7-day launch plan for this product, one task per day, using only free tools.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Find my first customers",
+  "prompt": "Describe the product, then ask: 'Where do I find my first 10 customers for this? List 5 places, what to say in each, and what to offer first.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Write a refund policy",
+  "prompt": "Ask: 'Write a simple, fair refund policy for my small online service, in plain words a customer can understand.'"
+ },
+ {
+  "category": "Business & Freelancing",
+  "title": "Turn a skill into income",
+  "prompt": "List your skills, then ask: 'I know [skills]. Give me 5 ways to earn money from these skills as a student, ranked from easiest to start.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Write a professional email",
+  "prompt": "Give the purpose, then ask: 'Write a professional email to [person] about [topic]. Keep it under 120 words, polite, and with a clear request at the end.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Apologise professionally",
+  "prompt": "Describe the mistake, then ask: 'Write a short, honest apology email. Own the mistake, say what I will fix, and don't make excuses.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Ask a teacher for help",
+  "prompt": "Ask: 'Write a polite email to my teacher asking for help with [topic]. Mention what I already tried, and ask for a short meeting.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Follow up without being annoying",
+  "prompt": "Ask: 'Write a polite follow-up email. I emailed 5 days ago and got no reply. Remind them once, briefly, and offer an easy way to reply.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Say no politely",
+  "prompt": "Describe the request, then ask: 'Write a polite email saying no to this request, without burning the relationship, and offer one alternative.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Write a thank-you email",
+  "prompt": "Ask: 'Write a short thank-you email to [person] for [reason]. Make it sound genuine, not copied.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Ask for a deadline extension",
+  "prompt": "Ask: 'Write a polite email asking for a 3-day extension on [assignment]. Give a short honest reason and say when I will submit.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Write a WhatsApp message for work",
+  "prompt": "Ask: 'Write a short, professional WhatsApp message to a client about [topic]. Friendly but clear, under 4 lines.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Summarise a long email thread",
+  "prompt": "Paste the thread, then ask: 'Summarise this email thread in 5 bullets: what was decided, what is still open, and who needs to do what.'"
+ },
+ {
+  "category": "Emails & Communication",
+  "title": "Write an out-of-office reply",
+  "prompt": "Ask: 'Write a short out-of-office email reply. I am away until [date], and for urgent things contact [person].'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Turn an idea into a research question",
+  "prompt": "Describe your topic, then ask: 'Turn this topic into 3 clear research questions, and tell me which one is the most doable for a student project.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Summarise a research paper",
+  "prompt": "Paste the abstract or paper, then ask: 'Summarise this paper in simple words: what problem, what method, what result, and what is still missing.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Find gaps in the literature",
+  "prompt": "Paste 3 paper summaries, then ask: 'What is missing in this research? List 3 gaps a student project could fill.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Write an introduction for my report",
+  "prompt": "Give your topic and results, then ask: 'Write a short introduction for my report: why this topic matters, what I did, and what I found, in under 200 words.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Explain a method section",
+  "prompt": "Paste the method, then ask: 'Explain this method in simple words, step by step, so I can describe it in my own words in the viva.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Make a table from my results",
+  "prompt": "Paste your results, then ask: 'Turn these results into a clear table, and write 3 sentences explaining what the table shows.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Write a conclusion",
+  "prompt": "Give your findings, then ask: 'Write a conclusion for my report: what I found, what it means, what the limits are, and what to do next.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Check my writing for clarity",
+  "prompt": "Paste your paragraph, then ask: 'Rewrite this paragraph to be clearer and shorter, without changing the meaning. Tell me what you changed.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Cite sources properly",
+  "prompt": "Ask: 'Show me how to cite this source in IEEE style, and give me one example sentence that uses the citation correctly.'"
+ },
+ {
+  "category": "Research & Writing",
+  "title": "Prepare viva questions",
+  "prompt": "Give your topic, then ask: 'I have a viva on this project. Give me the 15 questions a teacher is most likely to ask, with short answers.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Samjhao Roman Urdu mein",
+  "prompt": "Ask: 'Mujhe [topic] Roman Urdu mein samjhao, simple words mein, ek real-life example ke saath.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Urdu mein email likho",
+  "prompt": "Ask: 'Mujhe [person] ko [topic] par ek polite email Urdu mein likh do, 100 words se kam.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Translate English to simple Urdu",
+  "prompt": "Paste the English text, then ask: 'Is ko simple Urdu mein translate karo, jo ek normal banda asani se samajh sake.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Roman Urdu mein CV summary",
+  "prompt": "Ask: 'Meri skills [list] hain. Mere CV ke liye 3 lines ka professional summary Roman Urdu mein nahi, English mein likho, lekin mujhe pehle Roman Urdu mein samjhao ke summary mein kya likhna hai.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Urdu mein presentation banao",
+  "prompt": "Ask: 'Mujhe [topic] par ek presentation ka outline Urdu mein banao: introduction, 3 main points, aur conclusion.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Explain a difficult word",
+  "prompt": "Ask: 'Mujhe [English word] ka matlab Roman Urdu mein samjhao, aur 2 sentences mein use karke dikhao.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Urdu story se seekho",
+  "prompt": "Ask: 'Mujhe [topic] ek chhoti kahani ke zariye Roman Urdu mein samjhao, phir 3 sawal poochho ke main samjha ya nahi.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "WhatsApp message Urdu mein",
+  "prompt": "Ask: 'Mujhe apne teacher ko [topic] par ek polite WhatsApp message Urdu mein likh do.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Urdu mein business idea",
+  "prompt": "Ask: 'Mera business idea [idea] hai. Isko Roman Urdu mein samjhao ke main apne dost ko kaise pitch karun, 1 minute mein.'"
+ },
+ {
+  "category": "Urdu & Roman Urdu Prompts",
+  "title": "Exam ke liye Urdu notes",
+  "prompt": "Paste your English notes, then ask: 'In notes ko Roman Urdu mein short summary mein badal do, taake main jaldi revise kar sakun.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Make a logo idea",
+  "prompt": "Describe your brand, then ask: 'Suggest 5 logo ideas for [brand]. Describe each one: colours, shape, and why it fits.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Describe an image for a poster",
+  "prompt": "Describe your event, then ask: 'Write a detailed image prompt for a poster about [event], including style, colours, and mood.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Improve my photo caption",
+  "prompt": "Give the photo description, then ask: 'Write 5 captions for this photo for Instagram: 2 funny, 2 serious, 1 short.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Design a presentation slide",
+  "prompt": "Give the slide topic, then ask: 'Design this slide: a strong heading, 3 bullets max, and what image or chart to put on it.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Make a thumbnail idea",
+  "prompt": "Describe the video, then ask: 'Suggest 5 YouTube thumbnail ideas for this video: what text, what image, and what colours will make people click.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Create a colour palette",
+  "prompt": "Describe the brand, then ask: 'Suggest a colour palette of 4 colours for [brand], with hex codes and where to use each one.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Write an image prompt for AI art",
+  "prompt": "Describe the scene, then ask: 'Turn this into a detailed AI image prompt: subject, setting, lighting, style, and camera angle.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Design a simple flyer",
+  "prompt": "Give the event details, then ask: 'Write the text for a flyer: a headline, the 3 key details, and a call to action, in under 60 words.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Improve a bad photo description",
+  "prompt": "Paste your description, then ask: 'Rewrite this image description to be more vivid and specific, so an image generator can draw it well.'"
+ },
+ {
+  "category": "Image & Design Prompts",
+  "title": "Make an infographic outline",
+  "prompt": "Give the topic and data, then ask: 'Turn this into an infographic outline: a title, 4 sections, and what number or fact goes in each.'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Get better answers from AI",
+  "prompt": "Ask the AI: 'Before you answer, ask me 3 questions that will help you give me a better answer about [topic].'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Make AI check its own answer",
+  "prompt": "After an answer, ask: 'Now check your own answer. What could be wrong, what are you unsure about, and what should I verify myself?'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Ask AI to act as an expert",
+  "prompt": "Start with: 'Act as a [teacher / senior developer / doctor / lawyer] with 10 years of experience. Now help me with [problem].'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Break a big task into steps",
+  "prompt": "Ask: 'I want to [big goal]. Break it into small steps, tell me what to do first, and how long each step should take.'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Compare two options with AI",
+  "prompt": "Ask: 'Compare [A] and [B] for me in a table: cost, difficulty, time, and which one is better for a student.'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Turn a chat into notes",
+  "prompt": "At the end of a long chat, ask: 'Summarise everything we discussed in this chat into clean notes I can save.'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Use AI as a practice partner",
+  "prompt": "Ask: 'Pretend you are my interviewer / teacher / customer. Ask me questions one by one about [topic] and give me feedback on each answer.'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Stop AI from making things up",
+  "prompt": "Add to your prompt: 'If you are not sure about something, say so. Do not guess numbers, dates, or facts.'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Get a second opinion",
+  "prompt": "Ask: 'Give me the opposite view: what would someone who disagrees with this say, and what is their strongest argument?'"
+ },
+ {
+  "category": "Using AI Better",
+  "title": "Make AI write in your style",
+  "prompt": "Paste a sample of your writing, then ask: 'Write the next part in this same style: same tone, same sentence length, same level of formality.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Plan my day in 5 minutes",
+  "prompt": "Tell the AI your tasks, then ask: 'Plan my day: put the hardest task first, add breaks, and tell me what to skip if I run out of time.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Build a morning routine",
+  "prompt": "Ask: 'Make me a simple 30-minute morning routine for a student: wake up, study, exercise, breakfast, in that order.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Beat procrastination",
+  "prompt": "Describe the task you're avoiding, then ask: 'This task feels too big. Break it into a 5-minute first step I can do right now.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Plan a small budget",
+  "prompt": "Give your monthly money, then ask: 'Make me a simple monthly budget: food, transport, study, fun, and savings, in percentages.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Write a to-do list that works",
+  "prompt": "List your tasks, then ask: 'Sort these into: do today, do this week, and later. Tell me the top 3 for today.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Learn something in 30 days",
+  "prompt": "Ask: 'I want to learn [skill] in 30 days, 30 minutes a day. Make me a day-by-day plan with free resources.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Plan a trip cheaply",
+  "prompt": "Give the place and budget, then ask: 'Plan a 2-day trip to [place] on a student budget: transport, stay, food, and 3 things to see.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Write a daily journal prompt",
+  "prompt": "Ask: 'Give me 5 journal prompts for today: what I did well, what I learned, and what to improve tomorrow.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Stay focused while studying",
+  "prompt": "Ask: 'Give me a simple focus plan for a 2-hour study session: when to work, when to take breaks, and what to do if I get distracted.'"
+ },
+ {
+  "category": "Daily Life & Productivity",
+  "title": "Set a goal and track it",
+  "prompt": "Ask: 'I want to [goal] in 3 months. Break it into monthly milestones and tell me how to check my progress each week.'"
+ }
+]

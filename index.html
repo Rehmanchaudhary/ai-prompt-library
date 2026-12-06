@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Prompt Library — 104 prompts for ChatGPT, Muse & Gemini</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#0f172a;color:#e2e8f0}
+header{background:linear-gradient(135deg,#7c3aed,#db2777,#f59e0b);padding:56px 20px 40px;color:#fff;text-align:center}
+h1{margin:0 0 8px;font-size:38px}p.sub{opacity:.95;max-width:640px;margin:0 auto}
+input{width:min(560px,90%);padding:14px 18px;border-radius:999px;border:0;font-size:16px;margin-top:24px}
+main{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+.chips button{background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:999px;padding:7px 14px;margin:0 6px 8px 0;cursor:pointer}
+.chips button.on{background:#f59e0b;color:#111827;border-color:#f59e0b;font-weight:700}
+.card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:18px;margin:14px 0}
+.card h3{margin:0 0 4px}.tag{color:#fbbf24;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.card p{color:#cbd5e1;line-height:1.5}.copy{background:#fff;color:#111827;border:0;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+footer{text-align:center;color:#64748b;padding:20px}a{color:#fbbf24}</style></head><body>
+<header><h1>🤖 AI Prompt Library</h1><p class="sub">104 ready-to-use prompts for ChatGPT, Muse &amp; Gemini — coding, study, CV, business, Urdu and more. Copy, paste, replace the [brackets].</p>
+<input id="q" placeholder="Search prompts… e.g. interview, bug, CV" oninput="render()"></header>
+<main><div class="chips" id="chips"></div><div id="list"></div></main>
+<footer>MIT licensed · by Abdul Rehman · <a href="https://github.com/Rehmanchaudhary/ai-prompt-library">GitHub repo</a></footer>
+<script>
+let data=[], cat='All';
+fetch('prompts.json').then(r=>r.json()).then(d=>{data=d; buildChips(); render();});
+function buildChips(){const cats=['All',...new Set(data.map(p=>p.category))];
+document.getElementById('chips').innerHTML=cats.map(c=>`<button class="${c===cat?'on':''}" onclick="cat='${c.replace(/'/g,"\\'")}';buildChips();render()">${c}</button>`).join('');}
+function render(){const q=(document.getElementById('q').value||'').toLowerCase();
+const rows=data.filter(p=>(cat==='All'||p.category===cat)&&(!q||(p.title+' '+p.prompt).toLowerCase().includes(q)));
+document.getElementById('list').innerHTML=rows.map((p,i)=>`<div class="card"><span class="tag">${p.category}</span><h3>${p.title}</h3><p>${p.prompt}</p><button class="copy" onclick="navigator.clipboard.writeText(this.dataset.t);this.textContent='Copied ✓'" data-t="${p.prompt.replace(/"/g,'&quot;')}">Copy prompt</button></div>`).join('')||'<p>No prompts match. Try another word.</p>';}
+</script></body></html>
